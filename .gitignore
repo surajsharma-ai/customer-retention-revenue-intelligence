@@ -1,0 +1,13 @@
+# Office / Word temporary files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS generated files
+.DS_Store
+Thumbs.db
